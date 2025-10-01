@@ -10,15 +10,23 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Spacer()
+            
+            CardView(frontText: "🎴 Front", backText: "⭐ Back")
+            
+            Spacer()
+            Text("Tap the card to flip")
+                .font(.headline)
+                .foregroundColor(.gray)
+            
+            Spacer()
         }
-        .padding()
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+    }
 }
+
